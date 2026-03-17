@@ -1,0 +1,41 @@
+/* App-specific styles */
+
+/* Ensure smooth scrolling behavior */
+html {
+  scroll-behavior: auto;
+}
+
+/* Hide scrollbar for cleaner look while maintaining functionality */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1B3A2F;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D8A23A;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #E5B84A;
+}
+
+/* Selection color */
+::selection {
+  background: #D8A23A;
+  color: #1B3A2F;
+}
+
+/* Focus styles */
+*:focus-visible {
+  outline: 2px solid #D8A23A;
+  outline-offset: 2px;
+}
+
+/* Prevent text selection on interactive elements */
+button, nav {
+  user-select: none;
+}
